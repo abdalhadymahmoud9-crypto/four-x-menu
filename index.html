@@ -64,6 +64,18 @@
   .shead h2{font-size:clamp(22px,6vw,30px);line-height:1.25}
   .ssub{margin:2px 0 0;font-size:12px;opacity:.6}
   .rows{list-style:none;margin:0;padding:0}
+  .cards{list-style:none;margin:14px 0 4px;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+  .card{border-radius:16px;overflow:hidden;background:color-mix(in srgb,currentColor 7%,transparent)}
+  .ph{position:relative;aspect-ratio:1/1;background:#ddd8cf;overflow:hidden}
+  .ph img{width:100%;height:100%;object-fit:cover;display:block}
+  .tag{position:absolute;inset-inline-start:7px;top:7px;background:rgba(0,0,0,.5);color:#fff;font-size:9px;
+    padding:3px 6px;border-radius:999px;backdrop-filter:blur(2px)}
+  .pb{position:absolute;inset-inline-end:7px;bottom:7px;background:#fff;color:#1B1410;font-weight:800;
+    font-size:12.5px;padding:4px 9px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.28)}
+  .pb i{font-style:normal;font-size:10px;opacity:.6;margin-inline-start:2px}
+  .cbody{padding:8px 10px 11px;display:flex;flex-direction:column;gap:1px}
+  .cbody .nm{font-size:13.5px;font-weight:700;line-height:1.35}
+  .cbody .desc{font-size:10.5px;opacity:.62;margin:0}
   .row{display:flex;align-items:baseline;gap:8px;padding:12px 0;border-bottom:1px solid;
     border-color:color-mix(in srgb,currentColor 12%,transparent)}
   .row:last-child{border-bottom:0}
@@ -121,17 +133,33 @@
           <p class="ssub">Starters</p>
         </div>
       </header>
+      <ul class="cards">
+        <li class="card">
+          <div class="ph"><img src="p/fries.webp" alt="طبق بطاطس فارم" loading="lazy"><span class="tag">صورة توضيحية</span><span class="pb">30<i>ج</i></span></div>
+          <div class="cbody"><span class="nm">طبق بطاطس فارم</span><span class="desc">Farm Fries Plate</span></div>
+        </li>
+        <li class="card">
+          <div class="ph"><img src="p/loaded_fries.webp" alt="طبق بطاطس فارم موزريلا شيدر" loading="lazy"><span class="tag">صورة توضيحية</span><span class="pb">40<i>ج</i></span></div>
+          <div class="cbody"><span class="nm">طبق بطاطس فارم موزريلا شيدر</span><span class="desc">Farm Fries, Mozzarella &amp; Cheddar</span></div>
+        </li>
+        <li class="card">
+          <div class="ph"><img src="p/onion_rings.webp" alt="حلقات بصل" loading="lazy"><span class="tag">صورة توضيحية</span><span class="pb">45<i>ج</i></span></div>
+          <div class="cbody"><span class="nm">حلقات بصل</span><span class="desc">Onion Rings</span></div>
+        </li>
+        <li class="card">
+          <div class="ph"><img src="p/tandoori.webp" alt="طبق استربس" loading="lazy"><span class="tag">صورة توضيحية</span><span class="pb">60<i>ج</i></span></div>
+          <div class="cbody"><span class="nm">طبق استربس</span><span class="desc">Strips Plate</span></div>
+        </li>
+        <li class="card">
+          <div class="ph"><img src="p/garlic_bread.webp" alt="طبق خبز بالثوم والموزريلا" loading="lazy"><span class="tag">صورة توضيحية</span><span class="pb">40<i>ج</i></span></div>
+          <div class="cbody"><span class="nm">طبق خبز بالثوم والموزريلا</span><span class="desc">Garlic &amp; Mozzarella Bread</span></div>
+        </li>
+        <li class="card">
+          <div class="ph"><img src="p/meatballs.webp" alt="طبق ميت بولز" loading="lazy"><span class="tag">صورة توضيحية</span><span class="pb">70<i>ج</i></span></div>
+          <div class="cbody"><span class="nm">طبق ميت بولز</span><span class="desc">Meatballs Plate</span></div>
+        </li>
+      </ul>
       <ul class="rows">
-        <li class="row">
-          <div class="rl"><span class="nm">طبق بطاطس فارم</span><span class="desc">Farm Fries Plate</span></div>
-          <span class="dots"></span>
-          <span class="price">30<i>ج</i></span>
-        </li>
-        <li class="row">
-          <div class="rl"><span class="nm">طبق بطاطس فارم موزريلا شيدر</span><span class="desc">Farm Fries, Mozzarella &amp; Cheddar</span></div>
-          <span class="dots"></span>
-          <span class="price">40<i>ج</i></span>
-        </li>
         <li class="row">
           <div class="rl"><span class="nm">ماجنم فرايز</span><span class="desc">Magnum Fries</span></div>
           <span class="dots"></span>
@@ -141,26 +169,6 @@
           <div class="rl"><span class="nm">أصابع موزريلا</span><span class="desc">Mozzarella Sticks</span></div>
           <span class="dots"></span>
           <span class="price">60<i>ج</i></span>
-        </li>
-        <li class="row">
-          <div class="rl"><span class="nm">حلقات بصل</span><span class="desc">Onion Rings</span></div>
-          <span class="dots"></span>
-          <span class="price">45<i>ج</i></span>
-        </li>
-        <li class="row">
-          <div class="rl"><span class="nm">طبق استربس</span><span class="desc">Strips Plate</span></div>
-          <span class="dots"></span>
-          <span class="price">60<i>ج</i></span>
-        </li>
-        <li class="row">
-          <div class="rl"><span class="nm">طبق خبز بالثوم والموزريلا</span><span class="desc">Garlic &amp; Mozzarella Bread</span></div>
-          <span class="dots"></span>
-          <span class="price">40<i>ج</i></span>
-        </li>
-        <li class="row">
-          <div class="rl"><span class="nm">طبق ميت بولز</span><span class="desc">Meatballs Plate</span></div>
-          <span class="dots"></span>
-          <span class="price">70<i>ج</i></span>
         </li>
         <li class="row">
           <div class="rl"><span class="nm">طبق مقبلات فور إكس</span><span class="desc">Four X Mixed Starters</span></div>
@@ -177,16 +185,17 @@
           <p class="ssub">Soup</p>
         </div>
       </header>
+      <ul class="cards">
+        <li class="card">
+          <div class="ph"><img src="p/soup_mushroom.webp" alt="شوربة كريمة مشروم" loading="lazy"><span class="tag">صورة توضيحية</span><span class="pb">60<i>ج</i></span></div>
+          <div class="cbody"><span class="nm">شوربة كريمة مشروم</span><span class="desc">Cream of Mushroom Soup</span></div>
+        </li>
+      </ul>
       <ul class="rows">
         <li class="row">
           <div class="rl"><span class="nm">شوربة كريمة فراخ</span><span class="desc">Cream of Chicken Soup</span></div>
           <span class="dots"></span>
           <span class="price">70<i>ج</i></span>
-        </li>
-        <li class="row">
-          <div class="rl"><span class="nm">شوربة كريمة مشروم</span><span class="desc">Cream of Mushroom Soup</span></div>
-          <span class="dots"></span>
-          <span class="price">60<i>ج</i></span>
         </li>
         <li class="row">
           <div class="rl"><span class="nm">شوربة كريمة تشيكن مشروم</span><span class="desc">Chicken Mushroom Cream Soup</span></div>
@@ -203,16 +212,29 @@
           <p class="ssub">Main Plates</p>
         </div>
       </header>
+      <ul class="cards">
+        <li class="card">
+          <div class="ph"><img src="p/fajita_beef.webp" alt="بيف فاهيتا" loading="lazy"><span class="tag">صورة توضيحية</span><span class="pb">230<i>ج</i></span></div>
+          <div class="cbody"><span class="nm">بيف فاهيتا</span><span class="desc">Beef Fajita</span></div>
+        </li>
+        <li class="card">
+          <div class="ph"><img src="p/grilled_chicken.webp" alt="طبق جريلد تشيكن" loading="lazy"><span class="tag">صورة توضيحية</span><span class="pb">150<i>ج</i></span></div>
+          <div class="cbody"><span class="nm">طبق جريلد تشيكن</span><span class="desc">Grilled Chicken Plate</span></div>
+        </li>
+        <li class="card">
+          <div class="ph"><img src="p/fried_chicken.webp" alt="طبق تشيكن كرسيبي" loading="lazy"><span class="tag">صورة توضيحية</span><span class="pb">150<i>ج</i></span></div>
+          <div class="cbody"><span class="nm">طبق تشيكن كرسيبي</span><span class="desc">Crispy Chicken Plate</span></div>
+        </li>
+        <li class="card">
+          <div class="ph"><img src="p/cordon_bleu.webp" alt="طبق كوردن بلو" loading="lazy"><span class="tag">صورة توضيحية</span><span class="pb">160<i>ج</i></span></div>
+          <div class="cbody"><span class="nm">طبق كوردن بلو</span><span class="desc">Cordon Bleu Plate</span></div>
+        </li>
+      </ul>
       <ul class="rows">
         <li class="row">
           <div class="rl"><span class="nm">تشيكن فاهيتا</span><span class="desc">Chicken Fajita</span></div>
           <span class="dots"></span>
           <span class="price">180<i>ج</i></span>
-        </li>
-        <li class="row">
-          <div class="rl"><span class="nm">بيف فاهيتا</span><span class="desc">Beef Fajita</span></div>
-          <span class="dots"></span>
-          <span class="price">230<i>ج</i></span>
         </li>
         <li class="row">
           <div class="rl"><span class="nm">ميكس فاهيتا</span><span class="desc">Mixed Fajita</span></div>
@@ -230,16 +252,6 @@
           <span class="price">350<i>ج</i></span>
         </li>
         <li class="row">
-          <div class="rl"><span class="nm">طبق جريلد تشيكن</span><span class="desc">Grilled Chicken Plate</span></div>
-          <span class="dots"></span>
-          <span class="price">150<i>ج</i></span>
-        </li>
-        <li class="row">
-          <div class="rl"><span class="nm">طبق تشيكن كرسيبي</span><span class="desc">Crispy Chicken Plate</span></div>
-          <span class="dots"></span>
-          <span class="price">150<i>ج</i></span>
-        </li>
-        <li class="row">
           <div class="rl"><span class="nm">طبق ميكس تشيكن</span><span class="desc">Mixed Chicken Plate</span></div>
           <span class="dots"></span>
           <span class="price">150<i>ج</i></span>
@@ -248,11 +260,6 @@
           <div class="rl"><span class="nm">طبق تشيكن تندوري</span><span class="desc">Tandoori Chicken Plate</span></div>
           <span class="dots"></span>
           <span class="price">175<i>ج</i></span>
-        </li>
-        <li class="row">
-          <div class="rl"><span class="nm">طبق كوردن بلو</span><span class="desc">Cordon Bleu Plate</span></div>
-          <span class="dots"></span>
-          <span class="price">160<i>ج</i></span>
         </li>
         <li class="row">
           <div class="rl"><span class="nm">طبق تشيكن فور ماجيو</span><span class="desc">Chicken Four Maggio Plate</span></div>
@@ -274,12 +281,25 @@
           <p class="ssub">Pasta</p>
         </div>
       </header>
-      <ul class="rows">
-        <li class="row">
-          <div class="rl"><span class="nm">اسباجتي بلونيز</span><span class="desc">Spaghetti Bolognese</span></div>
-          <span class="dots"></span>
-          <span class="price">80<i>ج</i></span>
+      <ul class="cards">
+        <li class="card">
+          <div class="ph"><img src="p/pasta_bolognese.webp" alt="اسباجتي بلونيز" loading="lazy"><span class="tag">صورة توضيحية</span><span class="pb">80<i>ج</i></span></div>
+          <div class="cbody"><span class="nm">اسباجتي بلونيز</span><span class="desc">Spaghetti Bolognese</span></div>
         </li>
+        <li class="card">
+          <div class="ph"><img src="p/pasta_white.webp" alt="تشيكن ألفريدو فوتشيني" loading="lazy"><span class="tag">صورة توضيحية</span><span class="pb">95<i>ج</i></span></div>
+          <div class="cbody"><span class="nm">تشيكن ألفريدو فوتشيني</span><span class="desc">Chicken Alfredo Fettuccine</span></div>
+        </li>
+        <li class="card">
+          <div class="ph"><img src="p/pasta_baked.webp" alt="فورونو كرسيبي" loading="lazy"><span class="tag">صورة توضيحية</span><span class="pb">120<i>ج</i></span></div>
+          <div class="cbody"><span class="nm">فورونو كرسيبي</span><span class="desc">Forno Crispy</span></div>
+        </li>
+        <li class="card">
+          <div class="ph"><img src="p/pasta_seafood.webp" alt="مكرونة سي فود" loading="lazy"><span class="tag">صورة توضيحية</span><span class="pb">150<i>ج</i></span></div>
+          <div class="cbody"><span class="nm">مكرونة سي فود</span><span class="desc">Seafood Pasta</span></div>
+        </li>
+      </ul>
+      <ul class="rows">
         <li class="row">
           <div class="rl"><span class="nm">مكرونة أربيتانا</span><span class="desc">Arrabbiata Pasta</span></div>
           <span class="dots"></span>
@@ -289,11 +309,6 @@
           <div class="rl"><span class="nm">مكرونة سجق</span><span class="desc">Sausage Pasta</span></div>
           <span class="dots"></span>
           <span class="price">80<i>ج</i></span>
-        </li>
-        <li class="row">
-          <div class="rl"><span class="nm">تشيكن ألفريدو فوتشيني</span><span class="desc">Chicken Alfredo Fettuccine</span></div>
-          <span class="dots"></span>
-          <span class="price">95<i>ج</i></span>
         </li>
         <li class="row">
           <div class="rl"><span class="nm">مكرونة مشكل جبن</span><span class="desc">Four Cheese Pasta</span></div>
@@ -307,11 +322,6 @@
         </li>
         <li class="row">
           <div class="rl"><span class="nm">مكرونة كرسيبي رانش</span><span class="desc">Crispy Ranch Pasta</span></div>
-          <span class="dots"></span>
-          <span class="price">120<i>ج</i></span>
-        </li>
-        <li class="row">
-          <div class="rl"><span class="nm">فورونو كرسيبي</span><span class="desc">Forno Crispy</span></div>
           <span class="dots"></span>
           <span class="price">120<i>ج</i></span>
         </li>
@@ -341,11 +351,6 @@
           <span class="price">160<i>ج</i></span>
         </li>
         <li class="row">
-          <div class="rl"><span class="nm">مكرونة سي فود</span><span class="desc">Seafood Pasta</span></div>
-          <span class="dots"></span>
-          <span class="price">150<i>ج</i></span>
-        </li>
-        <li class="row">
           <div class="rl"><span class="nm">مكرونة فراخ ريد صوص</span><span class="desc">Chicken Red Sauce Pasta</span></div>
           <span class="dots"></span>
           <span class="price">75<i>ج</i></span>
@@ -360,6 +365,16 @@
           <p class="ssub">Tortilla</p>
         </div>
       </header>
+      <ul class="cards">
+        <li class="card">
+          <div class="ph"><img src="p/wrap_chicken.webp" alt="تورتيلا تشيكن كرانشي" loading="lazy"><span class="tag">صورة توضيحية</span><span class="pb">80<i>ج</i></span></div>
+          <div class="cbody"><span class="nm">تورتيلا تشيكن كرانشي</span><span class="desc">Chicken Crunchy Tortilla</span></div>
+        </li>
+        <li class="card">
+          <div class="ph"><img src="p/wrap_other.webp" alt="تورتيلا كوردن بلو" loading="lazy"><span class="tag">صورة توضيحية</span><span class="pb">75<i>ج</i></span></div>
+          <div class="cbody"><span class="nm">تورتيلا كوردن بلو</span><span class="desc">Cordon Bleu Tortilla</span></div>
+        </li>
+      </ul>
       <ul class="rows">
         <li class="row">
           <div class="rl"><span class="nm">تورتيلا بطاطس</span><span class="desc">Potato Tortilla</span></div>
@@ -372,11 +387,6 @@
           <span class="price">45<i>ج</i></span>
         </li>
         <li class="row">
-          <div class="rl"><span class="nm">تورتيلا تشيكن كرانشي</span><span class="desc">Chicken Crunchy Tortilla</span></div>
-          <span class="dots"></span>
-          <span class="price">80<i>ج</i></span>
-        </li>
-        <li class="row">
           <div class="rl"><span class="nm">تورتيلا تشيكن فاهيتا</span><span class="desc">Chicken Fajita Tortilla</span></div>
           <span class="dots"></span>
           <span class="price">90<i>ج</i></span>
@@ -385,11 +395,6 @@
           <div class="rl"><span class="nm">تورتيلا شيش طاووك</span><span class="desc">Shish Tawook Tortilla</span></div>
           <span class="dots"></span>
           <span class="price">70<i>ج</i></span>
-        </li>
-        <li class="row">
-          <div class="rl"><span class="nm">تورتيلا كوردن بلو</span><span class="desc">Cordon Bleu Tortilla</span></div>
-          <span class="dots"></span>
-          <span class="price">75<i>ج</i></span>
         </li>
         <li class="row">
           <div class="rl"><span class="nm">تورتيلا فاهيتا جمبري</span><span class="desc">Shrimp Fajita Tortilla</span></div>
@@ -406,6 +411,20 @@
           <p class="ssub">Sandwiches</p>
         </div>
       </header>
+      <ul class="cards">
+        <li class="card">
+          <div class="ph"><img src="p/sandwich_kofta.webp" alt="كفتة مشوية" loading="lazy"><span class="tag">صورة توضيحية</span><span class="pb">50<i>ج</i></span></div>
+          <div class="cbody"><span class="nm">كفتة مشوية</span><span class="desc">Grilled Kofta Sandwich</span></div>
+        </li>
+        <li class="card">
+          <div class="ph"><img src="p/sandwich_sausage.webp" alt="سجق اسكندراني" loading="lazy"><span class="tag">صورة توضيحية</span><span class="pb">50<i>ج</i></span></div>
+          <div class="cbody"><span class="nm">سجق اسكندراني</span><span class="desc">Alexandrian Sausage Sandwich</span></div>
+        </li>
+        <li class="card">
+          <div class="ph"><img src="p/sandwich_chicken.webp" alt="تشيكن زنجر" loading="lazy"><span class="tag">صورة توضيحية</span><span class="pb">60<i>ج</i></span></div>
+          <div class="cbody"><span class="nm">تشيكن زنجر</span><span class="desc">Chicken Zinger Sandwich</span></div>
+        </li>
+      </ul>
       <ul class="rows">
         <li class="row">
           <div class="rl"><span class="nm">بطاطس فارم</span><span class="desc">Farm Potato Sandwich</span></div>
@@ -418,27 +437,12 @@
           <span class="price">30<i>ج</i></span>
         </li>
         <li class="row">
-          <div class="rl"><span class="nm">كفتة مشوية</span><span class="desc">Grilled Kofta Sandwich</span></div>
-          <span class="dots"></span>
-          <span class="price">50<i>ج</i></span>
-        </li>
-        <li class="row">
-          <div class="rl"><span class="nm">سجق اسكندراني</span><span class="desc">Alexandrian Sausage Sandwich</span></div>
-          <span class="dots"></span>
-          <span class="price">50<i>ج</i></span>
-        </li>
-        <li class="row">
           <div class="rl"><span class="nm">تشيكن فاهيتا</span><span class="desc">Chicken Fajita Sandwich</span></div>
           <span class="dots"></span>
           <span class="price">80<i>ج</i></span>
         </li>
         <li class="row">
           <div class="rl"><span class="nm">تشيكن كرسيبي</span><span class="desc">Crispy Chicken Sandwich</span></div>
-          <span class="dots"></span>
-          <span class="price">60<i>ج</i></span>
-        </li>
-        <li class="row">
-          <div class="rl"><span class="nm">تشيكن زنجر</span><span class="desc">Chicken Zinger Sandwich</span></div>
           <span class="dots"></span>
           <span class="price">60<i>ج</i></span>
         </li>
@@ -502,12 +506,25 @@
           <p class="ssub">Burger</p>
         </div>
       </header>
-      <ul class="rows">
-        <li class="row">
-          <div class="rl"><span class="nm">تشيكن برجر</span><span class="desc">Chicken Burger</span></div>
-          <span class="dots"></span>
-          <span class="price">75<i>ج</i></span>
+      <ul class="cards">
+        <li class="card">
+          <div class="ph"><img src="p/burger_chicken.webp" alt="تشيكن برجر" loading="lazy"><span class="tag">صورة توضيحية</span><span class="pb">75<i>ج</i></span></div>
+          <div class="cbody"><span class="nm">تشيكن برجر</span><span class="desc">Chicken Burger</span></div>
         </li>
+        <li class="card">
+          <div class="ph"><img src="p/burger_beef.webp" alt="كلاسيك برجر" loading="lazy"><span class="tag">صورة توضيحية</span><span class="pb">90<i>ج</i></span></div>
+          <div class="cbody"><span class="nm">كلاسيك برجر</span><span class="desc">Classic Burger</span></div>
+        </li>
+        <li class="card">
+          <div class="ph"><img src="p/burger_mushroom.webp" alt="مشروم برجر" loading="lazy"><span class="tag">صورة توضيحية</span><span class="pb">95<i>ج</i></span></div>
+          <div class="cbody"><span class="nm">مشروم برجر</span><span class="desc">Mushroom Burger</span></div>
+        </li>
+        <li class="card">
+          <div class="ph"><img src="p/burger_double.webp" alt="دبل بيف برجر" loading="lazy"><span class="tag">صورة توضيحية</span><span class="pb">140<i>ج</i></span></div>
+          <div class="cbody"><span class="nm">دبل بيف برجر</span><span class="desc">Double Beef Burger</span></div>
+        </li>
+      </ul>
+      <ul class="rows">
         <li class="row">
           <div class="rl"><span class="nm">تشيكن تشيز برجر</span><span class="desc">Chicken Cheese Burger</span></div>
           <span class="dots"></span>
@@ -529,29 +546,14 @@
           <span class="price">150<i>ج</i></span>
         </li>
         <li class="row">
-          <div class="rl"><span class="nm">كلاسيك برجر</span><span class="desc">Classic Burger</span></div>
-          <span class="dots"></span>
-          <span class="price">90<i>ج</i></span>
-        </li>
-        <li class="row">
           <div class="rl"><span class="nm">تشيز برجر</span><span class="desc">Cheese Burger</span></div>
           <span class="dots"></span>
           <span class="price">100<i>ج</i></span>
         </li>
         <li class="row">
-          <div class="rl"><span class="nm">مشروم برجر</span><span class="desc">Mushroom Burger</span></div>
-          <span class="dots"></span>
-          <span class="price">95<i>ج</i></span>
-        </li>
-        <li class="row">
           <div class="rl"><span class="nm">كامبوي برجر</span><span class="desc">Cowboy Burger</span></div>
           <span class="dots"></span>
           <span class="price">120<i>ج</i></span>
-        </li>
-        <li class="row">
-          <div class="rl"><span class="nm">دبل بيف برجر</span><span class="desc">Double Beef Burger</span></div>
-          <span class="dots"></span>
-          <span class="price">140<i>ج</i></span>
         </li>
         <li class="row">
           <div class="rl"><span class="nm">تريبل بيف برجر</span><span class="desc">Triple Beef Burger</span></div>
@@ -573,17 +575,25 @@
           <p class="ssub">Pizza</p>
         </div>
       </header>
+      <ul class="cards">
+        <li class="card">
+          <div class="ph"><img src="p/pizza_margherita.webp" alt="مارجريتا" loading="lazy"><span class="tag">صورة توضيحية</span><span class="pb">80 / 100<i>ج</i></span></div>
+          <div class="cbody"><span class="nm">مارجريتا</span><span class="desc">L / XL</span></div>
+        </li>
+        <li class="card">
+          <div class="ph"><img src="p/pizza_cheese.webp" alt="ميكس تشيز" loading="lazy"><span class="tag">صورة توضيحية</span><span class="pb">110 / 140<i>ج</i></span></div>
+          <div class="cbody"><span class="nm">ميكس تشيز</span><span class="desc">L / XL</span></div>
+        </li>
+        <li class="card">
+          <div class="ph"><img src="p/pizza_pepperoni.webp" alt="بيبروني" loading="lazy"><span class="tag">صورة توضيحية</span><span class="pb">110 / 140<i>ج</i></span></div>
+          <div class="cbody"><span class="nm">بيبروني</span><span class="desc">L / XL</span></div>
+        </li>
+        <li class="card">
+          <div class="ph"><img src="p/pizza_seafood.webp" alt="سي فود" loading="lazy"><span class="tag">صورة توضيحية</span><span class="pb">150 / 190<i>ج</i></span></div>
+          <div class="cbody"><span class="nm">سي فود</span><span class="desc">L / XL</span></div>
+        </li>
+      </ul>
       <ul class="rows">
-        <li class="row">
-          <div class="rl"><span class="nm">مارجريتا</span><span class="desc">L / XL</span></div>
-          <span class="dots"></span>
-          <span class="price">80 / 100<i>ج</i></span>
-        </li>
-        <li class="row">
-          <div class="rl"><span class="nm">ميكس تشيز</span><span class="desc">L / XL</span></div>
-          <span class="dots"></span>
-          <span class="price">110 / 140<i>ج</i></span>
-        </li>
         <li class="row">
           <div class="rl"><span class="nm">مغروم</span><span class="desc">L / XL</span></div>
           <span class="dots"></span>
@@ -615,11 +625,6 @@
           <span class="price">130 / 160<i>ج</i></span>
         </li>
         <li class="row">
-          <div class="rl"><span class="nm">بيبروني</span><span class="desc">L / XL</span></div>
-          <span class="dots"></span>
-          <span class="price">110 / 140<i>ج</i></span>
-        </li>
-        <li class="row">
           <div class="rl"><span class="nm">سوبر سوبريم</span><span class="desc">L / XL</span></div>
           <span class="dots"></span>
           <span class="price">140 / 175<i>ج</i></span>
@@ -631,11 +636,6 @@
         </li>
         <li class="row">
           <div class="rl"><span class="nm">جمبري</span><span class="desc">L / XL</span></div>
-          <span class="dots"></span>
-          <span class="price">150 / 190<i>ج</i></span>
-        </li>
-        <li class="row">
-          <div class="rl"><span class="nm">سي فود</span><span class="desc">L / XL</span></div>
           <span class="dots"></span>
           <span class="price">150 / 190<i>ج</i></span>
         </li>
