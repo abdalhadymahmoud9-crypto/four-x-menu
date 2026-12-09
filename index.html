@@ -1,0 +1,1471 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0E8C86">
+<title>Four X Restaurant — المنيو</title>
+<meta name="description" content="منيو فور إكس — مطعم وكافيه في أبو حمص">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Four X Restaurant — المنيو">
+<meta property="og:title" content="Four X Restaurant — المنيو">
+<meta property="og:description" content="منيو فور إكس — مطعم وكافيه في أبو حمص">
+<meta property="og:url" content="https://abdalhadymahmoud9-crypto.github.io/four-x-menu/">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:image" content="https://abdalhadymahmoud9-crypto.github.io/four-x-menu/hero.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Four X Restaurant — المنيو">
+<meta name="twitter:description" content="منيو فور إكس — مطعم وكافيه في أبو حمص">
+<link rel="preload" href="kufi-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face{font-family:'Kufi';src:url('kufi-arabic-700.woff2') format('woff2');font-weight:700;font-display:swap;
+    unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+200C-200E,U+2010-2011,U+FB50-FDFF,U+FE70-FEFC;}
+  @font-face{font-family:'Kufi';src:url('kufi-latin-700.woff2') format('woff2');font-weight:700;font-display:swap;
+    unicode-range:U+0000-00FF,U+2000-206F,U+20AC;}
+  :root{
+    --ground:#F1EBE1; --card:#FCF9F4; --ink:#17130F; --muted:#7A6C61;
+    --accent:#0E8C86; --accent2:#7B4FB0; --on:#FFFFFF;
+    --disp:'Kufi','Noto Kufi Arabic','Segoe UI',Tahoma,sans-serif;
+    --body:'Segoe UI',Tahoma,'Noto Sans Arabic',Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--ground);color:var(--ink);font-family:var(--body);
+    -webkit-font-smoothing:antialiased;overflow-x:hidden}
+  .wrap{max-width:1000px;margin:0 auto;padding-inline:16px}
+  h1,h2,h3{font-family:var(--disp);font-weight:700;margin:0}
+
+  /* hero */
+  .hero{position:relative;padding:0 0 0}
+  .hero-img{position:relative;height:clamp(180px,44vw,300px);overflow:hidden;background:#d9d1c6}
+  .hero-img img{width:100%;height:100%;object-fit:cover;display:block}
+  .hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.34))}
+  .hero-card{position:relative;z-index:2;max-width:1000px;margin:-54px auto 0;padding:0 14px}
+  .hero-in{background:var(--accent);color:var(--on);border-radius:26px;padding:20px 20px 22px}
+  .hero-top{display:flex;align-items:center;gap:14px}
+  .logo{width:58px;height:58px;flex:0 0 auto;border-radius:16px;background:#fff;object-fit:contain;padding:6px}
+  .hero h1{font-size:clamp(24px,6.6vw,34px);line-height:1.2}
+  .hero .line{margin:2px 0 0;font-size:13.5px;opacity:.92;line-height:1.6}
+  .hero .meta{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:16px;font-size:12.5px;opacity:.9}
+  .hero .meta span{display:inline-flex;align-items:center;gap:6px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;margin-top:18px;
+    background:#fff;color:var(--accent);text-decoration:none;font-weight:700;font-size:15px;
+    padding:13px 20px;border-radius:999px}
+  .btn svg{width:19px;height:19px;fill:currentColor}
+
+  /* chips */
+  .cats{position:sticky;top:0;z-index:20;background:linear-gradient(var(--ground) 72%,rgba(241,235,225,0));
+    padding:14px 0 10px;margin-top:8px}
+  .cats-in{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-inline:16px;max-width:1000px;margin:0 auto}
+  .cats-in::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;border:0;background:rgba(23,19,15,.06);color:var(--ink);font-family:var(--body);
+    font-size:13px;font-weight:700;padding:9px 15px;border-radius:999px;cursor:pointer}
+  .chip.on{background:var(--accent);color:var(--on)}
+
+  /* deck */
+  .deck{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;
+    padding:6px 0 4px;outline:none}
+  .deck::-webkit-scrollbar{display:none}
+  .slide{flex:0 0 100%;scroll-snap-align:center;display:flex;justify-content:center;padding:4px 14px 0}
+  .card{position:relative;width:min(100%,430px,calc((100svh - 210px) * 0.75));aspect-ratio:3/4;
+    background:var(--card);border-radius:26px;overflow:hidden;display:flex;flex-direction:column;
+    align-items:center;padding:9% 0}
+  .band{position:absolute;inset-block:0;inset-inline-end:0;width:46px;background:var(--accent);
+    display:grid;place-items:center;color:var(--on)}
+  .band span{writing-mode:vertical-rl;transform:rotate(180deg);font-family:var(--disp);
+    font-size:11px;letter-spacing:.42em;font-weight:700;text-transform:uppercase}
+  .circle{width:30%;aspect-ratio:1/1;margin-top:4%;border-radius:50%;display:grid;place-items:center;
+    background:color-mix(in srgb,var(--accent) 9%,#fff)}
+  .circle img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+  .mono{font-family:var(--disp);font-size:clamp(34px,10vw,52px);color:var(--accent);opacity:.9}
+  .txt{text-align:center;padding:0 18px;margin-top:34px}
+  .kick{font-family:var(--body);font-size:11px;letter-spacing:.28em;color:var(--accent);opacity:.75;margin-bottom:12px}
+  .card h2{font-size:clamp(21px,5.8vw,29px);line-height:1.35}
+  .en{font-family:Georgia,'Times New Roman',serif;font-style:italic;font-size:12.5px;
+    letter-spacing:.06em;color:var(--muted);margin:10px 0 0}
+  .ctrl{display:flex;align-items:center;justify-content:center;gap:16px;padding:12px 0 4px}
+  .nav{width:40px;height:40px;border-radius:50%;border:0;background:rgba(23,19,15,.07);
+    color:var(--ink);font-size:17px;cursor:pointer;display:grid;place-items:center}
+  .nav:disabled{opacity:.35}
+  .count{font-size:12.5px;color:var(--muted);letter-spacing:.08em;min-width:64px;text-align:center}
+
+  /* printed menu */
+  .printed{padding:26px 0 30px}
+  .printed h3{font-size:19px}
+  .psub{margin:6px 0 14px;font-size:13px;color:var(--muted)}
+  .shots{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;padding-bottom:6px}
+  .shots::-webkit-scrollbar{display:none}
+  .shot{flex:0 0 auto;width:44vw;max-width:190px;border-radius:14px;overflow:hidden;background:#e6dfd4}
+  .shot img{width:100%;display:block}
+
+  /* footer + bar */
+  .foot{padding:26px 0 110px;font-size:12.5px;color:var(--muted);line-height:1.9}
+  .foot b{display:block;font-family:var(--disp);color:var(--ink);font-size:15px;margin-bottom:4px}
+  .foot a{color:var(--accent);font-weight:700;text-decoration:none}
+  .bar{position:fixed;inset-inline:0;bottom:0;z-index:40;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+    background:linear-gradient(180deg,rgba(241,235,225,0),var(--ground) 42%)}
+  .bar a{display:flex;align-items:center;justify-content:center;gap:9px;background:var(--accent);
+    color:var(--on);text-decoration:none;font-weight:700;font-size:15.5px;padding:15px;border-radius:16px}
+  .bar svg{width:20px;height:20px;fill:currentColor}
+  @media(min-width:760px){
+    .bar{display:none} .foot{padding-bottom:40px} .shot{width:170px}
+  }
+  @media(prefers-reduced-motion:reduce){.deck{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-img"><img src="hero.webp" alt="فور إكس"></div>
+  <div class="hero-card">
+    <div class="hero-in">
+      <div class="hero-top">
+        <img class="logo" src="logo.webp" alt="فور إكس">
+        <div>
+          <h1>فور إكس</h1>
+          <p class="line">مطعم وكافيه في أبو حمص</p>
+        </div>
+      </div>
+      <div class="meta">
+        <span>أبو حمص، البحيرة</span>
+        <span>مفتوح كل يوم · دليفري وتيك أواي</span>
+      </div>
+      <a class="btn" href="https://wa.me/201200271271">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20zm4.5-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2 0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.8 2.1.8 2.6.7 3 .6.5-.1 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2z"/></svg>
+        اطلب على واتساب
+      </a>
+    </div>
+  </div>
+</header>
+
+<nav class="cats" aria-label="أقسام المنيو">
+  <div class="cats-in">
+    <button class="chip on" data-cat="*">الكل</button>
+    <button class="chip" data-cat="مقبلات">مقبلات</button><button class="chip" data-cat="شوربة">شوربة</button><button class="chip" data-cat="أطباق رئيسية">أطباق رئيسية</button><button class="chip" data-cat="مكرونة">مكرونة</button><button class="chip" data-cat="تورتيلا">تورتيلا</button><button class="chip" data-cat="ساندوتشات">ساندوتشات</button><button class="chip" data-cat="برجر">برجر</button><button class="chip" data-cat="بيتزا">بيتزا</button><button class="chip" data-cat="كريب">كريب</button><button class="chip" data-cat="إضافات">إضافات</button>
+  </div>
+</nav>
+
+<main class="deck" id="deck" tabindex="0" aria-label="المنيو">
+      <article class="slide" data-cat="مقبلات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ب</span></div>
+          <div class="txt">
+            <div class="kick">مقبلات</div>
+            <h2>طبق بطاطس فارم</h2>
+            <p class="en">Farm Fries Plate</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="مقبلات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ب</span></div>
+          <div class="txt">
+            <div class="kick">مقبلات</div>
+            <h2>طبق بطاطس فارم موزريلا شيدر</h2>
+            <p class="en">Farm Fries, Mozzarella &amp; Cheddar</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="مقبلات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">م</span></div>
+          <div class="txt">
+            <div class="kick">مقبلات</div>
+            <h2>ماجنم فرايز</h2>
+            <p class="en">Magnum Fries</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="مقبلات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">أ</span></div>
+          <div class="txt">
+            <div class="kick">مقبلات</div>
+            <h2>أصابع موزريلا</h2>
+            <p class="en">Mozzarella Sticks</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="مقبلات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ح</span></div>
+          <div class="txt">
+            <div class="kick">مقبلات</div>
+            <h2>حلقات بصل</h2>
+            <p class="en">Onion Rings</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="مقبلات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ا</span></div>
+          <div class="txt">
+            <div class="kick">مقبلات</div>
+            <h2>طبق استربس</h2>
+            <p class="en">Strips Plate</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="مقبلات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">خ</span></div>
+          <div class="txt">
+            <div class="kick">مقبلات</div>
+            <h2>طبق خبز بالثوم والموزريلا</h2>
+            <p class="en">Garlic &amp; Mozzarella Bread</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="مقبلات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">م</span></div>
+          <div class="txt">
+            <div class="kick">مقبلات</div>
+            <h2>طبق ميت بولز</h2>
+            <p class="en">Meatballs Plate</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="مقبلات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">م</span></div>
+          <div class="txt">
+            <div class="kick">مقبلات</div>
+            <h2>طبق مقبلات فور إكس</h2>
+            <p class="en">Four X Mixed Starters</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="شوربة">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ش</span></div>
+          <div class="txt">
+            <div class="kick">شوربة</div>
+            <h2>شوربة كريمة فراخ</h2>
+            <p class="en">Cream of Chicken Soup</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="شوربة">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ش</span></div>
+          <div class="txt">
+            <div class="kick">شوربة</div>
+            <h2>شوربة كريمة مشروم</h2>
+            <p class="en">Cream of Mushroom Soup</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="شوربة">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ش</span></div>
+          <div class="txt">
+            <div class="kick">شوربة</div>
+            <h2>شوربة كريمة تشيكن مشروم</h2>
+            <p class="en">Chicken Mushroom Cream Soup</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="أطباق رئيسية">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ت</span></div>
+          <div class="txt">
+            <div class="kick">أطباق رئيسية</div>
+            <h2>تشيكن فاهيتا</h2>
+            <p class="en">Chicken Fajita</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="أطباق رئيسية">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ب</span></div>
+          <div class="txt">
+            <div class="kick">أطباق رئيسية</div>
+            <h2>بيف فاهيتا</h2>
+            <p class="en">Beef Fajita</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="أطباق رئيسية">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">م</span></div>
+          <div class="txt">
+            <div class="kick">أطباق رئيسية</div>
+            <h2>ميكس فاهيتا</h2>
+            <p class="en">Mixed Fajita</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="أطباق رئيسية">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ف</span></div>
+          <div class="txt">
+            <div class="kick">أطباق رئيسية</div>
+            <h2>فاهيتا جمبري</h2>
+            <p class="en">Shrimp Fajita</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="أطباق رئيسية">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ف</span></div>
+          <div class="txt">
+            <div class="kick">أطباق رئيسية</div>
+            <h2>فاهيتا سي فود</h2>
+            <p class="en">Seafood Fajita</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="أطباق رئيسية">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ج</span></div>
+          <div class="txt">
+            <div class="kick">أطباق رئيسية</div>
+            <h2>طبق جريلد تشيكن</h2>
+            <p class="en">Grilled Chicken Plate</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="أطباق رئيسية">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ت</span></div>
+          <div class="txt">
+            <div class="kick">أطباق رئيسية</div>
+            <h2>طبق تشيكن كرسيبي</h2>
+            <p class="en">Crispy Chicken Plate</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="أطباق رئيسية">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">م</span></div>
+          <div class="txt">
+            <div class="kick">أطباق رئيسية</div>
+            <h2>طبق ميكس تشيكن</h2>
+            <p class="en">Mixed Chicken Plate</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="أطباق رئيسية">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ت</span></div>
+          <div class="txt">
+            <div class="kick">أطباق رئيسية</div>
+            <h2>طبق تشيكن تندوري</h2>
+            <p class="en">Tandoori Chicken Plate</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="أطباق رئيسية">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ك</span></div>
+          <div class="txt">
+            <div class="kick">أطباق رئيسية</div>
+            <h2>طبق كوردن بلو</h2>
+            <p class="en">Cordon Bleu Plate</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="أطباق رئيسية">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ت</span></div>
+          <div class="txt">
+            <div class="kick">أطباق رئيسية</div>
+            <h2>طبق تشيكن فور ماجيو</h2>
+            <p class="en">Chicken Four Maggio Plate</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="أطباق رئيسية">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ت</span></div>
+          <div class="txt">
+            <div class="kick">أطباق رئيسية</div>
+            <h2>طبق تشيكن كانتري</h2>
+            <p class="en">Country Chicken Plate</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="مكرونة">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ا</span></div>
+          <div class="txt">
+            <div class="kick">مكرونة</div>
+            <h2>اسباجتي بلونيز</h2>
+            <p class="en">Spaghetti Bolognese</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="مكرونة">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">م</span></div>
+          <div class="txt">
+            <div class="kick">مكرونة</div>
+            <h2>مكرونة أربيتانا</h2>
+            <p class="en">Arrabbiata Pasta</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="مكرونة">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">م</span></div>
+          <div class="txt">
+            <div class="kick">مكرونة</div>
+            <h2>مكرونة سجق</h2>
+            <p class="en">Sausage Pasta</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="مكرونة">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ت</span></div>
+          <div class="txt">
+            <div class="kick">مكرونة</div>
+            <h2>تشيكن ألفريدو فوتشيني</h2>
+            <p class="en">Chicken Alfredo Fettuccine</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="مكرونة">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">م</span></div>
+          <div class="txt">
+            <div class="kick">مكرونة</div>
+            <h2>مكرونة مشكل جبن</h2>
+            <p class="en">Four Cheese Pasta</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="مكرونة">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">م</span></div>
+          <div class="txt">
+            <div class="kick">مكرونة</div>
+            <h2>مكرونة نجرسكو</h2>
+            <p class="en">Pasta Negresco</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="مكرونة">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">م</span></div>
+          <div class="txt">
+            <div class="kick">مكرونة</div>
+            <h2>مكرونة كرسيبي رانش</h2>
+            <p class="en">Crispy Ranch Pasta</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="مكرونة">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ف</span></div>
+          <div class="txt">
+            <div class="kick">مكرونة</div>
+            <h2>فورونو كرسيبي</h2>
+            <p class="en">Forno Crispy</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="مكرونة">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">م</span></div>
+          <div class="txt">
+            <div class="kick">مكرونة</div>
+            <h2>مكرونة بسطرمة</h2>
+            <p class="en">Pastirma Pasta</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="مكرونة">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ب</span></div>
+          <div class="txt">
+            <div class="kick">مكرونة</div>
+            <h2>بينا سوفير سوبريم</h2>
+            <p class="en">Penne Supreme</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="مكرونة">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">م</span></div>
+          <div class="txt">
+            <div class="kick">مكرونة</div>
+            <h2>مكرونة ستيبك هاوس</h2>
+            <p class="en">Steakhouse Pasta</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="مكرونة">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">م</span></div>
+          <div class="txt">
+            <div class="kick">مكرونة</div>
+            <h2>مكرونة جمبري</h2>
+            <p class="en">Shrimp Pasta</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="مكرونة">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">م</span></div>
+          <div class="txt">
+            <div class="kick">مكرونة</div>
+            <h2>مكرونة جمبري رانش</h2>
+            <p class="en">Shrimp Ranch Pasta</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="مكرونة">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">م</span></div>
+          <div class="txt">
+            <div class="kick">مكرونة</div>
+            <h2>مكرونة سي فود</h2>
+            <p class="en">Seafood Pasta</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="مكرونة">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">م</span></div>
+          <div class="txt">
+            <div class="kick">مكرونة</div>
+            <h2>مكرونة فراخ ريد صوص</h2>
+            <p class="en">Chicken Red Sauce Pasta</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="تورتيلا">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ت</span></div>
+          <div class="txt">
+            <div class="kick">تورتيلا</div>
+            <h2>تورتيلا بطاطس</h2>
+            <p class="en">Potato Tortilla</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="تورتيلا">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ت</span></div>
+          <div class="txt">
+            <div class="kick">تورتيلا</div>
+            <h2>تورتيلا جبنة مقلية</h2>
+            <p class="en">Fried Cheese Tortilla</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="تورتيلا">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ت</span></div>
+          <div class="txt">
+            <div class="kick">تورتيلا</div>
+            <h2>تورتيلا تشيكن كرانشي</h2>
+            <p class="en">Chicken Crunchy Tortilla</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="تورتيلا">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ت</span></div>
+          <div class="txt">
+            <div class="kick">تورتيلا</div>
+            <h2>تورتيلا تشيكن فاهيتا</h2>
+            <p class="en">Chicken Fajita Tortilla</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="تورتيلا">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ت</span></div>
+          <div class="txt">
+            <div class="kick">تورتيلا</div>
+            <h2>تورتيلا شيش طاووك</h2>
+            <p class="en">Shish Tawook Tortilla</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="تورتيلا">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ت</span></div>
+          <div class="txt">
+            <div class="kick">تورتيلا</div>
+            <h2>تورتيلا كوردن بلو</h2>
+            <p class="en">Cordon Bleu Tortilla</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="تورتيلا">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ت</span></div>
+          <div class="txt">
+            <div class="kick">تورتيلا</div>
+            <h2>تورتيلا فاهيتا جمبري</h2>
+            <p class="en">Shrimp Fajita Tortilla</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="ساندوتشات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ب</span></div>
+          <div class="txt">
+            <div class="kick">ساندوتشات</div>
+            <h2>بطاطس فارم</h2>
+            <p class="en">Farm Potato Sandwich</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="ساندوتشات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ج</span></div>
+          <div class="txt">
+            <div class="kick">ساندوتشات</div>
+            <h2>جبنة مقلية</h2>
+            <p class="en">Fried Cheese Sandwich</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="ساندوتشات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ك</span></div>
+          <div class="txt">
+            <div class="kick">ساندوتشات</div>
+            <h2>كفتة مشوية</h2>
+            <p class="en">Grilled Kofta Sandwich</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="ساندوتشات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">س</span></div>
+          <div class="txt">
+            <div class="kick">ساندوتشات</div>
+            <h2>سجق اسكندراني</h2>
+            <p class="en">Alexandrian Sausage Sandwich</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="ساندوتشات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ت</span></div>
+          <div class="txt">
+            <div class="kick">ساندوتشات</div>
+            <h2>تشيكن فاهيتا</h2>
+            <p class="en">Chicken Fajita Sandwich</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="ساندوتشات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ت</span></div>
+          <div class="txt">
+            <div class="kick">ساندوتشات</div>
+            <h2>تشيكن كرسيبي</h2>
+            <p class="en">Crispy Chicken Sandwich</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="ساندوتشات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ت</span></div>
+          <div class="txt">
+            <div class="kick">ساندوتشات</div>
+            <h2>تشيكن زنجر</h2>
+            <p class="en">Chicken Zinger Sandwich</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="ساندوتشات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ش</span></div>
+          <div class="txt">
+            <div class="kick">ساندوتشات</div>
+            <h2>شيش طاووك</h2>
+            <p class="en">Shish Tawook Sandwich</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="ساندوتشات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ت</span></div>
+          <div class="txt">
+            <div class="kick">ساندوتشات</div>
+            <h2>تشيكن كانتري</h2>
+            <p class="en">Country Chicken Sandwich</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="ساندوتشات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ت</span></div>
+          <div class="txt">
+            <div class="kick">ساندوتشات</div>
+            <h2>تشيكن تندوري</h2>
+            <p class="en">Tandoori Chicken Sandwich</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="ساندوتشات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ك</span></div>
+          <div class="txt">
+            <div class="kick">ساندوتشات</div>
+            <h2>كوردن بلو</h2>
+            <p class="en">Cordon Bleu Sandwich</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="ساندوتشات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ب</span></div>
+          <div class="txt">
+            <div class="kick">ساندوتشات</div>
+            <h2>بيف فاهيتا</h2>
+            <p class="en">Beef Fajita Sandwich</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="ساندوتشات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ت</span></div>
+          <div class="txt">
+            <div class="kick">ساندوتشات</div>
+            <h2>تشيكن كرانشي</h2>
+            <p class="en">Chicken Crunchy Sandwich</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="ساندوتشات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ج</span></div>
+          <div class="txt">
+            <div class="kick">ساندوتشات</div>
+            <h2>جريلد تشيكن</h2>
+            <p class="en">Grilled Chicken Sandwich</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="ساندوتشات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ت</span></div>
+          <div class="txt">
+            <div class="kick">ساندوتشات</div>
+            <h2>تشيكن سوبر سوبريم</h2>
+            <p class="en">Chicken Super Supreme Sandwich</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="ساندوتشات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ج</span></div>
+          <div class="txt">
+            <div class="kick">ساندوتشات</div>
+            <h2>جمبري بانية</h2>
+            <p class="en">Shrimp Banh Mi Sandwich</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="ساندوتشات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ف</span></div>
+          <div class="txt">
+            <div class="kick">ساندوتشات</div>
+            <h2>فاهيتا جمبري</h2>
+            <p class="en">Shrimp Fajita Sandwich</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="برجر">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ت</span></div>
+          <div class="txt">
+            <div class="kick">برجر</div>
+            <h2>تشيكن برجر</h2>
+            <p class="en">Chicken Burger</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="برجر">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ت</span></div>
+          <div class="txt">
+            <div class="kick">برجر</div>
+            <h2>تشيكن تشيز برجر</h2>
+            <p class="en">Chicken Cheese Burger</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="برجر">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">د</span></div>
+          <div class="txt">
+            <div class="kick">برجر</div>
+            <h2>دبل تشيكن برجر</h2>
+            <p class="en">Double Chicken Burger</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="برجر">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ب</span></div>
+          <div class="txt">
+            <div class="kick">برجر</div>
+            <h2>برجر تريبل</h2>
+            <p class="en">Triple Burger</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="برجر">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">س</span></div>
+          <div class="txt">
+            <div class="kick">برجر</div>
+            <h2>سلطع برجر</h2>
+            <p class="en">Sultan Burger</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="برجر">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ك</span></div>
+          <div class="txt">
+            <div class="kick">برجر</div>
+            <h2>كلاسيك برجر</h2>
+            <p class="en">Classic Burger</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="برجر">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ت</span></div>
+          <div class="txt">
+            <div class="kick">برجر</div>
+            <h2>تشيز برجر</h2>
+            <p class="en">Cheese Burger</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="برجر">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">م</span></div>
+          <div class="txt">
+            <div class="kick">برجر</div>
+            <h2>مشروم برجر</h2>
+            <p class="en">Mushroom Burger</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="برجر">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ك</span></div>
+          <div class="txt">
+            <div class="kick">برجر</div>
+            <h2>كامبوي برجر</h2>
+            <p class="en">Cowboy Burger</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="برجر">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">د</span></div>
+          <div class="txt">
+            <div class="kick">برجر</div>
+            <h2>دبل بيف برجر</h2>
+            <p class="en">Double Beef Burger</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="برجر">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ت</span></div>
+          <div class="txt">
+            <div class="kick">برجر</div>
+            <h2>تريبل بيف برجر</h2>
+            <p class="en">Triple Beef Burger</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="برجر">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ا</span></div>
+          <div class="txt">
+            <div class="kick">برجر</div>
+            <h2>الوحش برجر</h2>
+            <p class="en">The Monster Burger</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="بيتزا">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">م</span></div>
+          <div class="txt">
+            <div class="kick">بيتزا</div>
+            <h2>مارجريتا</h2>
+            <p class="en">Margherita</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="بيتزا">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">م</span></div>
+          <div class="txt">
+            <div class="kick">بيتزا</div>
+            <h2>ميكس تشيز</h2>
+            <p class="en">Mix Cheese</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="بيتزا">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">م</span></div>
+          <div class="txt">
+            <div class="kick">بيتزا</div>
+            <h2>مغروم</h2>
+            <p class="en">Maghroum</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="بيتزا">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ب</span></div>
+          <div class="txt">
+            <div class="kick">بيتزا</div>
+            <h2>بسطرمة</h2>
+            <p class="en">Pastirma</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="بيتزا">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">س</span></div>
+          <div class="txt">
+            <div class="kick">بيتزا</div>
+            <h2>سجق</h2>
+            <p class="en">Sausage</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="بيتزا">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ت</span></div>
+          <div class="txt">
+            <div class="kick">بيتزا</div>
+            <h2>تشيكن ألفريدو</h2>
+            <p class="en">Chicken Alfredo</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="بيتزا">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ت</span></div>
+          <div class="txt">
+            <div class="kick">بيتزا</div>
+            <h2>تشيكن تندوري</h2>
+            <p class="en">Tandoori Chicken</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="بيتزا">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">م</span></div>
+          <div class="txt">
+            <div class="kick">بيتزا</div>
+            <h2>ميكس رانش بيف</h2>
+            <p class="en">Mix Ranch Beef</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="بيتزا">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ب</span></div>
+          <div class="txt">
+            <div class="kick">بيتزا</div>
+            <h2>بيبروني</h2>
+            <p class="en">Pepperoni</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="بيتزا">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">س</span></div>
+          <div class="txt">
+            <div class="kick">بيتزا</div>
+            <h2>سوبر سوبريم</h2>
+            <p class="en">Super Supreme</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="بيتزا">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ت</span></div>
+          <div class="txt">
+            <div class="kick">بيتزا</div>
+            <h2>تونة</h2>
+            <p class="en">Tuna</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="بيتزا">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ج</span></div>
+          <div class="txt">
+            <div class="kick">بيتزا</div>
+            <h2>جمبري</h2>
+            <p class="en">Shrimp</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="بيتزا">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">س</span></div>
+          <div class="txt">
+            <div class="kick">بيتزا</div>
+            <h2>سي فود</h2>
+            <p class="en">Seafood</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="بيتزا">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ب</span></div>
+          <div class="txt">
+            <div class="kick">بيتزا</div>
+            <h2>بيتزا فور إكس</h2>
+            <p class="en">Four X Pizza</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="بيتزا">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ت</span></div>
+          <div class="txt">
+            <div class="kick">بيتزا</div>
+            <h2>تشيكن باربيكيو</h2>
+            <p class="en">BBQ Chicken</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="بيتزا">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ت</span></div>
+          <div class="txt">
+            <div class="kick">بيتزا</div>
+            <h2>تشيكن سويت شيلي</h2>
+            <p class="en">Sweet Chili Chicken</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="كريب">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ك</span></div>
+          <div class="txt">
+            <div class="kick">كريب</div>
+            <h2>كريب بطاطس</h2>
+            <p class="en">Potato Crepe</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="كريب">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ك</span></div>
+          <div class="txt">
+            <div class="kick">كريب</div>
+            <h2>كريب ميكس تشيز</h2>
+            <p class="en">Mix Cheese Crepe</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="كريب">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ك</span></div>
+          <div class="txt">
+            <div class="kick">كريب</div>
+            <h2>كريب تشيكن فاهيتا</h2>
+            <p class="en">Chicken Fajita Crepe</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="كريب">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ك</span></div>
+          <div class="txt">
+            <div class="kick">كريب</div>
+            <h2>كريب تشيكن كرسيبي</h2>
+            <p class="en">Crispy Chicken Crepe</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="كريب">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ك</span></div>
+          <div class="txt">
+            <div class="kick">كريب</div>
+            <h2>كريب تشيكن زنجر</h2>
+            <p class="en">Chicken Zinger Crepe</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="كريب">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ك</span></div>
+          <div class="txt">
+            <div class="kick">كريب</div>
+            <h2>كريب شيش طاووك</h2>
+            <p class="en">Shish Tawook Crepe</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="كريب">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ك</span></div>
+          <div class="txt">
+            <div class="kick">كريب</div>
+            <h2>كريب تشيكن كرانشي</h2>
+            <p class="en">Chicken Crunchy Crepe</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="كريب">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ك</span></div>
+          <div class="txt">
+            <div class="kick">كريب</div>
+            <h2>كريب سجق</h2>
+            <p class="en">Sausage Crepe</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="كريب">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ك</span></div>
+          <div class="txt">
+            <div class="kick">كريب</div>
+            <h2>كريب بسطرمة</h2>
+            <p class="en">Pastirma Crepe</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="كريب">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ك</span></div>
+          <div class="txt">
+            <div class="kick">كريب</div>
+            <h2>كريب سوبر سوبريم</h2>
+            <p class="en">Super Supreme Crepe</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="كريب">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ك</span></div>
+          <div class="txt">
+            <div class="kick">كريب</div>
+            <h2>كريب جمبري</h2>
+            <p class="en">Shrimp Crepe</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="كريب">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ك</span></div>
+          <div class="txt">
+            <div class="kick">كريب</div>
+            <h2>كريب سي فود</h2>
+            <p class="en">Seafood Crepe</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="كريب">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ك</span></div>
+          <div class="txt">
+            <div class="kick">كريب</div>
+            <h2>كريب فور إكس</h2>
+            <p class="en">Four X Crepe</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="كريب">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ك</span></div>
+          <div class="txt">
+            <div class="kick">كريب</div>
+            <h2>كريب مشكل لحوم</h2>
+            <p class="en">Mixed Meats Crepe</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="إضافات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ت</span></div>
+          <div class="txt">
+            <div class="kick">إضافات</div>
+            <h2>صوص تاكسس</h2>
+            <p class="en">Texas Sauce</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="إضافات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ش</span></div>
+          <div class="txt">
+            <div class="kick">إضافات</div>
+            <h2>صوص شيدر</h2>
+            <p class="en">Cheddar Sauce</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="إضافات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ر</span></div>
+          <div class="txt">
+            <div class="kick">إضافات</div>
+            <h2>صوص رانش</h2>
+            <p class="en">Ranch Sauce</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="إضافات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">س</span></div>
+          <div class="txt">
+            <div class="kick">إضافات</div>
+            <h2>صوص سويت شيلي</h2>
+            <p class="en">Sweet Chili Sauce</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="إضافات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ب</span></div>
+          <div class="txt">
+            <div class="kick">إضافات</div>
+            <h2>صوص باربيكيو</h2>
+            <p class="en">BBQ Sauce</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="إضافات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ف</span></div>
+          <div class="txt">
+            <div class="kick">إضافات</div>
+            <h2>فراخ</h2>
+            <p class="en">Extra Chicken</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="إضافات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">أ</span></div>
+          <div class="txt">
+            <div class="kick">إضافات</div>
+            <h2>طبق أرز بسمتي</h2>
+            <p class="en">Basmati Rice Plate</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="إضافات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ج</span></div>
+          <div class="txt">
+            <div class="kick">إضافات</div>
+            <h2>جبن موزريلا</h2>
+            <p class="en">Extra Mozzarella</p>
+          </div>
+        </div>
+      </article>
+      <article class="slide" data-cat="إضافات">
+        <div class="card">
+          <div class="band"><span>MENU</span></div>
+          <div class="circle"><span class="mono">ل</span></div>
+          <div class="txt">
+            <div class="kick">إضافات</div>
+            <h2>لحوم</h2>
+            <p class="en">Extra Meat</p>
+          </div>
+        </div>
+      </article>
+</main>
+
+<div class="ctrl">
+  <button class="nav" id="prev" aria-label="السابق">&#8250;</button>
+  <div class="count" id="count">1 / 114</div>
+  <button class="nav" id="next" aria-label="التالي">&#8249;</button>
+</div>
+
+  <section class="printed wrap">
+    <h3>المنيو المطبوع</h3>
+    <p class="psub">صور من منيو فور إكس نفسه، بالأسعار زي ما هي.</p>
+    <div class="shots"><a class="shot" href="menu-1.webp" target="_blank" rel="noopener"><img src="menu-1.webp" alt="منيو فور إكس المطبوع" loading="lazy"></a><a class="shot" href="menu-2.webp" target="_blank" rel="noopener"><img src="menu-2.webp" alt="منيو فور إكس المطبوع" loading="lazy"></a><a class="shot" href="menu-3.webp" target="_blank" rel="noopener"><img src="menu-3.webp" alt="منيو فور إكس المطبوع" loading="lazy"></a></div>
+  </section>
+<footer class="foot wrap">
+  <b>فور إكس</b>
+  أبو حمص، البحيرة · مفتوح كل يوم · دليفري وتيك أواي<br>
+  واتساب وتليفون: <a href="https://wa.me/201200271271">01200271271</a>
+</footer>
+
+<div class="bar"><a href="https://wa.me/201200271271">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20zm4.5-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.3 0-.5l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2 0 1.3.9 2.5 1 2.7.1.2 1.8 2.8 4.4 3.8 2.1.8 2.6.7 3 .6.5-.1 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2z"/></svg>
+  اطلب على واتساب</a></div>
+
+<script>
+(function(){
+  var deck=document.getElementById('deck'),
+      slides=[].slice.call(deck.querySelectorAll('.slide')),
+      count=document.getElementById('count'),
+      prev=document.getElementById('prev'),
+      next=document.getElementById('next'),
+      chips=[].slice.call(document.querySelectorAll('.chip')),
+      visible=slides.slice();
+
+  function idx(){ return Math.round(deck.scrollLeft / deck.clientWidth); }
+  function paint(){
+    var i=Math.min(visible.length, Math.max(0, idx()+1));
+    count.textContent = i + ' / ' + visible.length;
+    prev.disabled = i<=1; next.disabled = i>=visible.length;
+  }
+  function go(n){
+    var t=Math.min(visible.length-1, Math.max(0,n));
+    deck.scrollTo({left: t*deck.clientWidth, behavior:'smooth'});
+  }
+  deck.addEventListener('scroll', function(){ window.requestAnimationFrame(paint); }, {passive:true});
+  prev.addEventListener('click', function(){ go(idx()-1); });
+  next.addEventListener('click', function(){ go(idx()+1); });
+  deck.addEventListener('keydown', function(e){
+    if(e.key==='ArrowRight'){ go(idx()-1); }
+    if(e.key==='ArrowLeft'){ go(idx()+1); }
+  });
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('on'); });
+      c.classList.add('on');
+      var cat=c.getAttribute('data-cat');
+      visible=[];
+      slides.forEach(function(s){
+        var ok = cat==='*' || s.getAttribute('data-cat')===cat;
+        s.style.display = ok ? '' : 'none';
+        if(ok) visible.push(s);
+      });
+      deck.scrollTo({left:0});
+      paint();
+    });
+  });
+  paint();
+})();
+</script>
+</body>
+</html>
